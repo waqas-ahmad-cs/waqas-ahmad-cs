@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Waqas Ahmad 👋
 
-<!--
-**Waqas-Ahmad654/Waqas-Ahmad654** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BSCS Student · Web & Software Developer in Training · Graphic Design & UI/UX**
 
-Here are some ideas to get you started:
+📍 Peshawar, Pakistan · 🎓 BSCS, 5th Semester — City University of Science and Information Technology (CUSIT)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+- 🌱 Currently building skills in **HTML, CSS, JavaScript, C++ and SQL**
+- 🎨 Design background in **graphic design and UI/UX** — I care how software looks, not just that it works
+- 💻 Studying OOP, Data Structures & Algorithms, DBMS, Software Engineering, Operating Systems and Computer Networks
+- 🎯 Goal: real-world projects, an internship, and a career as a skilled software developer
+
+### Tech & Tools
+`C++` · `HTML` · `CSS` · `JavaScript` · `SQL` · `DBMS` · `OOP` · `Data Structures` · `UML` · `Graphic Design` · `UI/UX`
+
+### Featured Project
+- 🌐 **Personal Portfolio Website** — HTML, CSS & JavaScript
