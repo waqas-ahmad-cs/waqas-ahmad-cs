@@ -16,4 +16,4 @@
 `C++` · `HTML` · `CSS` · `JavaScript` · `SQL` · `DBMS` · `OOP` · `Data Structures` · `UML` · `Graphic Design` · `UI/UX`
 
 ### Featured Project
-- 🌐 **Personal Portfolio Website** — HTML, CSS & JavaScript
+- 🌐 [**Personal Portfolio Website**](https://waqas-ahmad654.github.io/portfolio/) — HTML, CSS & JavaScript
